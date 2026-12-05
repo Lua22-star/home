@@ -3,5 +3,10 @@
     background-color: gray
 }
 p {
-    color: dodgerblue
+    color: dodgerblue;
+    font-weight: bold;
+}
+.rounded {
+    border: double;
+    border-radius: 10px;
 }
